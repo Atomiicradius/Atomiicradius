@@ -7,6 +7,9 @@ I'm a computer science student at RV College of Engineering, Bengaluru. I build 
 
 Right now I'm building **Kelu**, a voice assistant that answers Karnataka's farmers in Kannada.
 
+<a href="https://www.linkedin.com/in/samarth-rao-a8088720a/"><img src="assets/plate-linkedin.svg" width="180" alt="LinkedIn"></a>
+<a href="mailto:samarthrao.p@gmail.com"><img src="assets/plate-email.svg" width="180" alt="Email samarthrao.p@gmail.com"></a>
+
 ## The collection
 
 <table>
@@ -106,8 +109,3 @@ wHACKiest 2026 prototype, team of four. English, Hindi and Kannada.
   <source media="(prefers-color-scheme: dark)" srcset="assets/year-night.svg">
   <img src="assets/year-day.svg" width="100%" alt="My last year of GitHub contributions drawn as a vinyl record">
 </picture>
-
-
-<!-- Add your links here, then delete this comment's arrows:
-**Say hello:** [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) or [email](mailto:YOU@example.com)
--->
