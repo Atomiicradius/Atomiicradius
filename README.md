@@ -21,7 +21,7 @@ Right now I'm building **Kelu**, a voice assistant that answers Karnataka's farm
 
 Ask a farming question out loud in Kannada and hear an answer, with live market prices and weather.
 
-My fine-tuned 129M speech model gets **48.9% word error** on unscripted regional speech. The 600M model Kelu runs today gets 52.5%.
+Fine-tuned a 129M Kannada speech model on 685 hours of audio: **11% fewer word errors** on unseen districts, matching a model 5x its size.
 
 `PyTorch` `FastAPI` `RAG` `React`
 </td>
