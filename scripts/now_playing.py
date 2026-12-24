@@ -1,10 +1,13 @@
 """Draw the "Now playing" hi-fi for the profile README (SVG, standard library only).
 
 now-playing.json decides what is on the turntable:
-  mode "pinned"  the title and subtitle in that file. If TRACK_TOKEN can read
-                 the repo, the date of its latest commit is added.
-  mode "auto"    the public repo you pushed to most recently.
-Commit messages are never read into the drawing, so private work stays private.
+  mode "auto"    whichever was worked on last: the pinned repo, or the public
+                 repo you pushed to most recently. Comparing them needs
+                 TRACK_TOKEN, a read-only token for the pinned private repo.
+                 Without it the pinned track plays, with no date.
+  mode "pinned"  always the pinned track.
+Commit messages are never read into the drawing, and no private repo other than
+the pinned one is ever looked at.
 """
 import datetime as dt
 import json
@@ -36,25 +39,34 @@ def day(stamp):
     return f"{d.day} {d:%B}"
 
 
+def last_public_push():
+    """Return (time, repo) of your latest public push outside the profile repo."""
+    login, token = os.environ["GH_LOGIN"], os.environ.get("GH_TOKEN")
+    for e in api(f"users/{login}/events/public?per_page=100", token):
+        repo = e["repo"]["name"]
+        if e["type"] == "PushEvent" and repo.lower() != f"{login}/{login}".lower():
+            return e["created_at"], repo
+    return "", None
+
+
 def pick(cfg):
     """Return (repo name, title, subtitle, date or None)."""
+    pinned = (cfg["repo"].split("/")[1], cfg["title"], cfg["subtitle"])
+    if not os.environ.get("TRACK_TOKEN"):
+        return (*pinned, None)
+    try:
+        commit = api(f"repos/{cfg['repo']}/commits?per_page=1", os.environ["TRACK_TOKEN"])[0]
+        when = commit["commit"]["committer"]["date"]
+    except (urllib.error.URLError, IndexError) as err:
+        print(f"could not read the pinned repo ({err}), leaving the date out")
+        return (*pinned, None)
     if cfg["mode"] == "auto":
-        login = os.environ["GH_LOGIN"]
-        for e in api(f"users/{login}/events/public?per_page=100", os.environ.get("GH_TOKEN")):
-            repo = e["repo"]["name"]
-            if e["type"] == "PushEvent" and repo.lower() != f"{login}/{login}".lower():
-                about = api(f"repos/{repo}", os.environ.get("GH_TOKEN")).get("description") or ""
-                name = repo.split("/")[1]
-                return name, name, about, day(e["created_at"])
-        print("no recent public push, using the pinned track")
-    when = None
-    if os.environ.get("TRACK_TOKEN"):
-        try:
-            commit = api(f"repos/{cfg['repo']}/commits?per_page=1", os.environ["TRACK_TOKEN"])[0]
-            when = day(commit["commit"]["committer"]["date"])
-        except (urllib.error.URLError, IndexError) as err:
-            print(f"could not read the pinned repo ({err}), leaving the date out")
-    return cfg["repo"].split("/")[1], cfg["title"], cfg["subtitle"], when
+        pushed, repo = last_public_push()
+        if repo and pushed > when:
+            about = api(f"repos/{repo}", os.environ.get("GH_TOKEN")).get("description") or ""
+            name = repo.split("/")[1]
+            return name, name, about, day(pushed)
+    return (*pinned, day(when))
 
 
 def clean(s, face):
