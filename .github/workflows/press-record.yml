@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths: ["scripts/**", ".github/workflows/press-record.yml"]
 
+concurrency: profile-art
+
 permissions:
   contents: write
 

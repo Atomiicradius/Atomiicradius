@@ -5,10 +5,10 @@
 
 I'm a computer science student at RV College of Engineering, Bengaluru. I build AI systems, measure whether they work, and give them interfaces people enjoy using.
 
-Right now I'm building **Kelu**, a voice assistant that answers Karnataka's farmers in Kannada.
-
 <a href="https://www.linkedin.com/in/samarth-rao-a8088720a/"><img src="assets/plate-linkedin.svg" width="180" alt="LinkedIn"></a>
 <a href="mailto:samarthrao.p@gmail.com"><img src="assets/plate-email.svg" width="180" alt="Email samarthrao.p@gmail.com"></a>
+
+<img src="assets/now-playing.svg" width="100%" alt="Now playing on the turntable: the project I am working on right now">
 
 ## The collection
 
@@ -102,6 +102,10 @@ wHACKiest 2026 prototype, team of four. English, Hindi and Kannada.
 ## The toolbox
 
 <img src="assets/toolbox.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript, C, C#, Java, SQL. AI and ML: PyTorch, Whisper fine-tuning, FAISS, GraphSAGE, RAG, MediaPipe. Backend and data: FastAPI, PostgreSQL, pgvector, Neo4j, Redis, MySQL, Docker. Frontend: React, Next.js, Three.js, WebGL, GSAP, Tailwind.">
+
+## The trophy shelf
+
+<img src="assets/trophies.svg" width="100%" alt="Top 1% and Elite + Silver in NPTEL Knowledge Management. Elite + Silver in NPTEL Data Science for Engineers. Cisco CCNA: Introduction to Networks course.">
 
 ## This year, on vinyl
 
