@@ -107,7 +107,6 @@ wHACKiest 2026 prototype, team of four. English, Hindi and Kannada.
   <img src="assets/year-day.svg" width="100%" alt="My last year of GitHub contributions drawn as a vinyl record">
 </picture>
 
-<sub>Each spoke is a week and each groove is a weekday. A GitHub Action presses a fresh copy every night.</sub>
 
 <!-- Add your links here, then delete this comment's arrows:
 **Say hello:** [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) or [email](mailto:YOU@example.com)
