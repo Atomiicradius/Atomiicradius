@@ -13,7 +13,7 @@ import sys
 import urllib.request
 
 HERE = pathlib.Path(__file__).parent
-OUT = HERE.parent / "assets"
+OUT = HERE.parent / "art"
 GLYPHS = json.loads((HERE / "glyphs.json").read_text())
 QUERY = """query($login:String!){user(login:$login){contributionsCollection{
 contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}"""

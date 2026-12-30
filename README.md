@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Samarth P Rao in neon above a sports car in a garage, with a turntable and records on the left and code and chess on the right">
+<img src="art/header.svg" width="100%" alt="Samarth P Rao in neon above a sports car in a garage, with a turntable and records on the left and code and chess on the right">
 
 I'm a computer science student at RV College of Engineering, Bengaluru. I build AI systems, measure whether they work, and give them interfaces people enjoy using.
 
@@ -9,7 +9,7 @@ I'm a computer science student at RV College of Engineering, Bengaluru. I build 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/kelu.svg" width="100%" alt="Kelu album sleeve: a Kannada voice waveform">
+<img src="art/kelu.svg" width="100%" alt="Kelu album sleeve: a Kannada voice waveform">
 
 **Kelu** (in progress, repo not public yet)
 
@@ -20,7 +20,7 @@ Fine-tuned a 129M Kannada speech model on 685 hours of audio: **11% fewer word e
 `PyTorch` `FastAPI` `RAG` `React`
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Atomiicradius/aegis-v2"><img src="assets/aegis.svg" width="100%" alt="Aegis album sleeve: two satellites on crossing orbits around Earth"></a>
+<a href="https://github.com/Atomiicradius/aegis-v2"><img src="art/aegis.svg" width="100%" alt="Aegis album sleeve: two satellites on crossing orbits around Earth"></a>
 
 **[Aegis](https://github.com/Atomiicradius/aegis-v2)**
 
@@ -33,7 +33,7 @@ Urgent jobs went from **65.5 s to 0.85 s** with a priority queue, and **0 jobs w
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Atomiicradius/Webcloak"><img src="assets/webcloak.svg" width="100%" alt="Webcloak album sleeve: a person made of dots, with a square of them missing"></a>
+<a href="https://github.com/Atomiicradius/Webcloak"><img src="art/webcloak.svg" width="100%" alt="Webcloak album sleeve: a person made of dots, with a square of them missing"></a>
 
 **[Webcloak](https://github.com/Atomiicradius/Webcloak)**
 
@@ -44,7 +44,7 @@ Frame part of your webcam view with your hands and whatever is inside it turns i
 `MediaPipe` `WebGL` `React` `GSAP`
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Atomiicradius/paper-compass"><img src="assets/paper-compass.svg" width="100%" alt="Paper Compass album sleeve: a compass surrounded by research papers, pointing at a missing one"></a>
+<a href="https://github.com/Atomiicradius/paper-compass"><img src="art/paper-compass.svg" width="100%" alt="Paper Compass album sleeve: a compass surrounded by research papers, pointing at a missing one"></a>
 
 **[Paper Compass](https://github.com/Atomiicradius/paper-compass)**
 
@@ -57,7 +57,7 @@ Maps a research field and points to combinations of methods and tasks that few p
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Atomiicradius/Mancave"><img src="assets/mancave.svg" width="100%" alt="Mancave album sleeve: half vinyl record, half alloy wheel"></a>
+<a href="https://github.com/Atomiicradius/Mancave"><img src="art/mancave.svg" width="100%" alt="Mancave album sleeve: half vinyl record, half alloy wheel"></a>
 
 **[Mancave](https://github.com/Atomiicradius/Mancave)**
 
@@ -66,7 +66,7 @@ A neon garage you can walk around in 3D. Swap the car on the platform, put a rec
 `Three.js` `GLSL` `Stockfish`
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Atomiicradius/saarthi-whackiest2026"><img src="assets/saarthi.svg" width="100%" alt="Saarthi album sleeve: a graduation cap with a rupee coin on its tassel, above a checklist"></a>
+<a href="https://github.com/Atomiicradius/saarthi-whackiest2026"><img src="art/saarthi.svg" width="100%" alt="Saarthi album sleeve: a graduation cap with a rupee coin on its tassel, above a checklist"></a>
 
 **[Saarthi](https://github.com/Atomiicradius/saarthi-whackiest2026)**
 
@@ -96,15 +96,15 @@ wHACKiest 2026 prototype, team of four. English, Hindi and Kannada.
 ## Tools
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-night-small.svg">
-  <source media="(max-width: 600px)" srcset="assets/tools-day-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-night.svg">
-  <img src="assets/tools-day.svg" width="100%" alt="Tools. Languages: Python, TypeScript, JavaScript, C, C#, Java, SQL. AI and ML: PyTorch, Whisper, FAISS, GraphSAGE, RAG, MediaPipe. Backend: FastAPI, PostgreSQL, pgvector, Neo4j, Redis, MySQL, Docker. Frontend: React, Next.js, Three.js, WebGL, GSAP, Tailwind.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="art/tools-night-small.svg">
+  <source media="(max-width: 600px)" srcset="art/tools-day-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="art/tools-night.svg">
+  <img src="art/tools-day.svg" width="100%" alt="Tools. Languages: Python, TypeScript, JavaScript, C, C#, Java, SQL. AI and ML: PyTorch, Whisper, FAISS, GraphSAGE, RAG, MediaPipe. Backend: FastAPI, PostgreSQL, pgvector, Neo4j, Redis, MySQL, Docker. Frontend: React, Next.js, Three.js, WebGL, GSAP, Tailwind.">
 </picture>
 
 ## This year, on vinyl
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/year-night.svg">
-  <img src="assets/year-day.svg" width="100%" alt="My last year of GitHub contributions drawn as a vinyl record">
+  <source media="(prefers-color-scheme: dark)" srcset="art/year-night.svg">
+  <img src="art/year-day.svg" width="100%" alt="My last year of GitHub contributions drawn as a vinyl record">
 </picture>
