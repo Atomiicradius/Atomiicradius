@@ -5,6 +5,8 @@
 
 I'm a computer science student at RV College of Engineering, Bengaluru. I build AI systems, measure whether they work, and give them interfaces people enjoy using.
 
+I mostly work in **Python** and **TypeScript**, with PyTorch and FAISS for the AI side, FastAPI and PostgreSQL behind it, and React and Three.js in front.
+
 <a href="https://www.linkedin.com/in/samarth-rao-a8088720a/"><img src="assets/plate-linkedin.svg" width="180" alt="LinkedIn"></a>
 <a href="mailto:samarthrao.p@gmail.com"><img src="assets/plate-email.svg" width="180" alt="Email samarthrao.p@gmail.com"></a>
 
@@ -96,10 +98,6 @@ wHACKiest 2026 prototype, team of four. English, Hindi and Kannada.
 | [Janus](https://github.com/Atomiicradius/Janus) | A reverse proxy written on raw Python sockets, with no web framework. |
 
 </details>
-
-## The toolbox
-
-<img src="assets/toolbox.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript, C, C#, Java, SQL. AI and ML: PyTorch, Whisper fine-tuning, FAISS, GraphSAGE, RAG, MediaPipe. Backend and data: FastAPI, PostgreSQL, pgvector, Neo4j, Redis, MySQL, Docker. Frontend: React, Next.js, Three.js, WebGL, GSAP, Tailwind.">
 
 ## This year, on vinyl
 
