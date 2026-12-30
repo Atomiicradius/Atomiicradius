@@ -5,8 +5,6 @@
 
 I'm a computer science student at RV College of Engineering, Bengaluru. I build AI systems, measure whether they work, and give them interfaces people enjoy using.
 
-I mostly work in **Python** and **TypeScript**, with PyTorch and FAISS for the AI side, FastAPI and PostgreSQL behind it, and React and Three.js in front.
-
 <a href="https://www.linkedin.com/in/samarth-rao-a8088720a/"><img src="assets/plate-linkedin.svg" width="180" alt="LinkedIn"></a>
 <a href="mailto:samarthrao.p@gmail.com"><img src="assets/plate-email.svg" width="180" alt="Email samarthrao.p@gmail.com"></a>
 
@@ -98,6 +96,15 @@ wHACKiest 2026 prototype, team of four. English, Hindi and Kannada.
 | [Janus](https://github.com/Atomiicradius/Janus) | A reverse proxy written on raw Python sockets, with no web framework. |
 
 </details>
+
+## Tools
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-night-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/tools-day-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-night.svg">
+  <img src="assets/tools-day.svg" width="100%" alt="Tools. Languages: Python, TypeScript, JavaScript, C, C#, Java, SQL. AI and ML: PyTorch, Whisper, FAISS, GraphSAGE, RAG, MediaPipe. Backend: FastAPI, PostgreSQL, pgvector, Neo4j, Redis, MySQL, Docker. Frontend: React, Next.js, Three.js, WebGL, GSAP, Tailwind.">
+</picture>
 
 ## This year, on vinyl
 
