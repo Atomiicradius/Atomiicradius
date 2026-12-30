@@ -18,10 +18,10 @@ GLYPHS = json.loads((HERE / "glyphs.json").read_text())
 QUERY = """query($login:String!){user(login:$login){contributionsCollection{
 contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}"""
 THEMES = {
-    "night": dict(ink="#ffe6ad", soft="#a9c4bd", rim="#5d6a6c"),
-    "day": dict(ink="#17403c", soft="#4d6b66", rim="#17181c"),
+    "night": dict(ink="#f0f6fc", soft="#9198a1", rim="#5d6a6c"),
+    "day": dict(ink="#1f2328", soft="#59636e", rim="#17181c"),
 }
-HEAT = ["#26292f", "#7a3a1f", "#c9572a", "#f29a38", "#ffe08a"]
+HEAT = ["#26292f", "#5c3324", "#a84a24", "#f2652a", "#ffb38a"]
 
 
 def fetch(login, token):
@@ -67,8 +67,6 @@ def render(days, theme, unit):
     for n in counts:
         run = run + 1 if n else 0
         best = max(best, run)
-    busy_day, busy = max(days, key=lambda d: d[1])
-    busy_day = dt.date.fromisoformat(busy_day)
 
     first = dt.date.fromisoformat(days[0][0])
     first -= dt.timedelta((first.weekday() + 1) % 7)  # weeks start on Sunday
@@ -80,22 +78,21 @@ def render(days, theme, unit):
         off = (dt.date.fromisoformat(date) - first).days
         a, r = (off // 7 + 0.5) * step, 82 + (off % 7) * 15.6
         o.append(f'<path fill="{HEAT[level(n, top)]}" d="{sector(cx, cy, r, r + 13.4, a + gap, a + step - gap)}"/>')
-    o.append(f'<g class="sp"><circle cx="{cx}" cy="{cy}" r="68" fill="#d8402c"/>'
-             f'<path d="M{cx} {cy}L{cx - 24} {cy - 63.6}A68 68 0 0 1 {cx + 24} {cy - 63.6}Z" fill="#f2b632"/></g>'
+    o.append(f'<g class="sp"><circle cx="{cx}" cy="{cy}" r="68" fill="#e8e5de"/>'
+             f'<path d="M{cx} {cy}L{cx - 24} {cy - 63.6}A68 68 0 0 1 {cx + 24} {cy - 63.6}Z" fill="#f2652a"/></g>'
              f'<circle cx="{cx}" cy="{cy}" r="7" fill="#15161a"/>')
 
-    o.append(text(f"{total:,}", 460, 122, 104, c["ink"], "b8"))
-    o.append(text(f"{unit} in the last year", 464, 164, 28, c["soft"]))
+    o.append(text(f"{total:,}", 460, 142, 104, c["ink"], "b8"))
+    o.append(text(f"{unit} in the last year", 464, 184, 28, c["soft"]))
     for i, line in enumerate([
         f"{active} active days",
         f"Longest streak {best} days",
-        f"Busiest day {busy_day.day} {busy_day:%b}, with {busy}",
     ]):
-        o.append(text(line, 464, 232 + i * 44, 30, c["ink"]))
-    o.append(text("Quiet", 464, 382, 22, c["soft"]))
+        o.append(text(line, 464, 252 + i * 44, 30, c["ink"]))
+    o.append(text("Quiet", 464, 366, 22, c["soft"]))
     for i, h in enumerate(HEAT):
-        o.append(f'<rect x="{530 + i * 34}" y="362" width="28" height="24" rx="3" fill="{h}" stroke="{c["rim"]}"/>')
-    o.append(text("loud", 712, 382, 22, c["soft"]))
+        o.append(f'<rect x="{530 + i * 34}" y="346" width="28" height="24" rx="3" fill="{h}" stroke="{c["rim"]}"/>')
+    o.append(text("loud", 712, 366, 22, c["soft"]))
     label = f"{total} {unit} in the last year, {active} active days, longest streak {best} days"
     css = (f".sp{{animation:sp 4s linear infinite;transform-origin:{cx}px {cy}px}}"
            "@keyframes sp{to{transform:rotate(360deg)}}"

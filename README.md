@@ -1,19 +1,15 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/garage-night.svg">
-  <img src="assets/garage-day.svg" width="100%" alt="Samarth P Rao. An illustrated garage with a red sports car, a spinning record and a computer.">
-</picture>
+<img src="assets/header.svg" width="100%" alt="Samarth P Rao in neon above a sports car in a garage, with a turntable and records on the left and code and chess on the right">
 
 I'm a computer science student at RV College of Engineering, Bengaluru. I build AI systems, measure whether they work, and give them interfaces people enjoy using.
 
-<a href="https://www.linkedin.com/in/samarth-rao-a8088720a/"><img src="assets/plate-linkedin.svg" width="180" alt="LinkedIn"></a>
-<a href="mailto:samarthrao.p@gmail.com"><img src="assets/plate-email.svg" width="180" alt="Email samarthrao.p@gmail.com"></a>
+[LinkedIn](https://www.linkedin.com/in/samarth-rao-a8088720a/) &nbsp; [Email](mailto:samarthrao.p@gmail.com)
 
 ## The collection
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/kelu.svg" width="100%" alt="Kelu album sleeve: paper-cut fields with a sound wave ploughed into them">
+<img src="assets/kelu.svg" width="100%" alt="Kelu album sleeve: a Kannada voice waveform">
 
 **Kelu** (in progress, repo not public yet)
 
@@ -37,7 +33,7 @@ Urgent jobs went from **65.5 s to 0.85 s** with a priority queue, and **0 jobs w
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Atomiicradius/Webcloak"><img src="assets/webcloak.svg" width="100%" alt="Webcloak album sleeve: a retro window that makes part of a person disappear"></a>
+<a href="https://github.com/Atomiicradius/Webcloak"><img src="assets/webcloak.svg" width="100%" alt="Webcloak album sleeve: a person made of dots, with a square of them missing"></a>
 
 **[Webcloak](https://github.com/Atomiicradius/Webcloak)**
 
@@ -48,7 +44,7 @@ Frame part of your webcam view with your hands and whatever is inside it turns i
 `MediaPipe` `WebGL` `React` `GSAP`
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Atomiicradius/paper-compass"><img src="assets/paper-compass.svg" width="100%" alt="Paper Compass album sleeve: a paper needle over a network of papers"></a>
+<a href="https://github.com/Atomiicradius/paper-compass"><img src="assets/paper-compass.svg" width="100%" alt="Paper Compass album sleeve: a compass surrounded by research papers, pointing at a missing one"></a>
 
 **[Paper Compass](https://github.com/Atomiicradius/paper-compass)**
 
@@ -65,12 +61,12 @@ Maps a research field and points to combinations of methods and tasks that few p
 
 **[Mancave](https://github.com/Atomiicradius/Mancave)**
 
-The garage at the top of this page, but in 3D and walkable. Swap the car on the platform, put a record on, or lose to Stockfish at the chessboard.
+A neon garage you can walk around in 3D. Swap the car on the platform, put a record on, or lose to Stockfish at the chessboard.
 
 `Three.js` `GLSL` `Stockfish`
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Atomiicradius/saarthi-whackiest2026"><img src="assets/saarthi.svg" width="100%" alt="Saarthi album sleeve: a wall of envelopes with the matching ones lit"></a>
+<a href="https://github.com/Atomiicradius/saarthi-whackiest2026"><img src="assets/saarthi.svg" width="100%" alt="Saarthi album sleeve: a graduation cap with a rupee coin on its tassel, above a checklist"></a>
 
 **[Saarthi](https://github.com/Atomiicradius/saarthi-whackiest2026)**
 
