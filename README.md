@@ -41,6 +41,8 @@ Frame part of your webcam view with your hands and whatever is inside it turns i
 
 **7 filters**, all running in the browser. No video leaves your device.
 
+**[Try it now](https://webcloak-peach.vercel.app)** (beta, still in development)
+
 `MediaPipe` `WebGL` `React` `GSAP`
 </td>
 <td width="50%" valign="top">
@@ -62,6 +64,8 @@ Maps a research field and points to combinations of methods and tasks that few p
 **[Mancave](https://github.com/Atomiicradius/Mancave)**
 
 A neon garage you can walk around in 3D. Swap the car on the platform, put a record on, or lose to Stockfish at the chessboard.
+
+**[Try it now](https://mancave-tan.vercel.app)** (beta, still in development)
 
 `Three.js` `GLSL` `Stockfish`
 </td>
